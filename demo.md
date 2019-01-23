@@ -8,3 +8,7 @@ Welcome to the Team-12 wiki
 1611|pankaj |
 |1601|abhishek|
 |1617|rashmi|
+
+***
+
+![](https://user-images.githubusercontent.com/46954118/51601131-94ad0d00-1f29-11e9-8657-ea03621befd5.jpg)

@@ -1,6 +1,6 @@
 
   
-     #  1.   Need Statement : **ROBOT MUSICIAN**
+    ###  Need statement : **Robot musician** 
 
 1. **2.** Designers: **1.RASHMI  2. PRADNYA 3.PANKAJ 4.ABHISHEK**
 2. **3.** Clients: **KLE TECH UNIVERSITY**
@@ -12,12 +12,8 @@
 | 2.How many types of tune do you want it to play? | 4 types of tunes. |       **      OBJECTIVES**     |
 | 3.How much can it cost? | Approximately 2500-3000 rupees.  |
 | 4.How often the bot will be used? | Once in a day. |
-|
-1. How big do you want it to be ?
- | Dimensions of  (0.6x0.6x0.5)meters.  |   ** **   **     CONSTRAINTS** |
-|
-1. Should it be child friendly?
- | Yes, in all aspects. |
+| 1. How big do you want it to be ? | Dimensions of  (0.6x0.6x0.5)meters.  |   ** **   **     CONSTRAINTS** |
+| 2. Should it be child friendly? | Yes, in all aspects. |
 | 3.How long should the tune be played? | For a duration of 30 seconds. |
 | 4. what should be the range of the audio? | It should be in range between 70-90 dB SPL. |   |
 | 1. Should it repeat the tune? | Yes. |      **      FUNCTIONS** |

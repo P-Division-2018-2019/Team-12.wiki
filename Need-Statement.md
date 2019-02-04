@@ -23,7 +23,7 @@
 | 3.Should it display the name of the tune it is playing? | Yes. |
 |  4.Should it have any other function ? | Alternatives where it can be used in the dark. |
 
- Following was the information obtained from basic research and customer interaction
+ Following was the information obtained from basic research and customer interaction :
 
 |        **Observation and from Lit.Survey** | **Requirements** |
 | --- | --- |

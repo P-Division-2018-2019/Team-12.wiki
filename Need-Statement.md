@@ -1,22 +1,24 @@
 
   
-    ###  Need statement : **Robot musician** 
+**1**. Need statement : **Robot musician** 
+ 
+**2.** Designers: **1.RASHMI  2. PRADNYA 3.PANKAJ 4.ABHISHEK**
 
- **2.** Designers: **1.RASHMI  2. PRADNYA 3.PANKAJ 4.ABHISHEK**
  **3.** Clients: **KLE TECH UNIVERSITY**
+
  **4.** Users: **KLE TECH STUDENTS**
 
 | **Questions such as** | **Answers** | **CATEGORIES** |
 | --- | --- | --- |
 | 1.What type of instrument it should play? | Piano |   |
-| 2.How many types of tune do you want it to play? | 4 types of tunes. |       **      OBJECTIVES**     |
+| 2.How many types of tune do you want it to play? | 4 types of tunes. |             OBJECTIVES     |
 | 3.How much can it cost? | Approximately 2500-3000 rupees.  |
 | 4.How often the bot will be used? | Once in a day. |
-| 1. How big do you want it to be ? | Dimensions of  (0.6x0.6x0.5)meters.  |   ** **   **     CONSTRAINTS** |
+| 1. How big do you want it to be ? | Dimensions of  (0.6x0.6x0.5)meters.  |        CONSTRAINTS |
 | 2. Should it be child friendly? | Yes, in all aspects. |
 | 3.How long should the tune be played? | For a duration of 30 seconds. |
 | 4. what should be the range of the audio? | It should be in range between 70-90 dB SPL. |   |
-| 1. Should it repeat the tune? | Yes. |      **      FUNCTIONS** |
+| 1. Should it repeat the tune? | Yes. |            FUNCTIONS |
 | 2.Should it be used manually too? | Yes. |
 | 3.Should it display the name of the tune it is playing? | Yes. |
 |  4.Should it have any other function ? | Alternatives where it can be used in the dark. |

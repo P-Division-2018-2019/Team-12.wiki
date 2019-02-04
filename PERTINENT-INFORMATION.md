@@ -29,6 +29,16 @@ Every note on the keyboard is generated with the robot touching the key  in 4 st
 
 Upon receiving information of music note and rhythm, the system will determine next targeted position for music playing based on music note information.
 
+
+***
+
+
+![](https://i.ytimg.com/vi/9wkYwee3KFA/hqdefault.jpg)
+
+***
+
+### ref :GOOGLE
+
                    Fig.1 is composed with anthropomorphic approach.
 
 

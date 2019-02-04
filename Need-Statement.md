@@ -2,9 +2,9 @@
   
     ###  Need statement : **Robot musician** 
 
-1. **2.** Designers: **1.RASHMI  2. PRADNYA 3.PANKAJ 4.ABHISHEK**
-2. **3.** Clients: **KLE TECH UNIVERSITY**
-3. **4.** Users: **KLE TECH STUDENTS**
+ **2.** Designers: **1.RASHMI  2. PRADNYA 3.PANKAJ 4.ABHISHEK**
+ **3.** Clients: **KLE TECH UNIVERSITY**
+ **4.** Users: **KLE TECH STUDENTS**
 
 | **Questions such as** | **Answers** | **CATEGORIES** |
 | --- | --- | --- |

@@ -10,7 +10,7 @@
 
 **Problem definition** :
 
-The robot musician is to be designed which should play piano as its musical instrument .Playing a total number of 4 tunes once in a day, which is both affordable and compact.
+Design a bot that can play a piano.It should play for tunes.It should be compact. It should also be cost efficient.
 
 
 **Constraints** :
@@ -25,7 +25,9 @@ The robot musician is to be designed which should play piano as its musical inst
 
 **Problem definition** :
 
-A robot musician is to be designed which should  play piano as its musical instrument playing a each tune for 20 to 30 seconds of 4 tunes once in a day which is compact (0.6x0.6x0.5 ) metre and should cost around 2500 to 3000 rupees and it should safe for children.
+
+Design a bot that can play a piano and offer a choice of four tunes to the user. The tune is  to be played for 30 seconds . it must be safe for children. The estimated cost is 2500-3000 rupees.
+
 
 
 
@@ -45,6 +47,8 @@ A robot musician is to be designed which should  play piano as its musical instr
 
 **Problem definition** :
 
-A robot musician is to be designed which should play a piano as its musical instrument ,playing a total of 4 tunes and should also repeat the tunes with a given function with an inbuilt input function for tunes  ranging from 20 to 30 seconds ,it should have both automatic and manual control ,form preferred  to be played and should be compact[0.6x0.6x0.5]metre and should cost around 2500 to 3000 rupees ,with an  additional feature of coloured  lights and it should be safe for children.
+
+Design a bot that can play a piano and offer a choice of four tunes to the user. The tune is  to be played for 30 seconds .The tune must be repeated when instructed .The name of the tune must be displayed. It must be safe for children. The estimated cost is 2500-3000 rupees. We must be able to use it both manually and automactically. It should have an additional function of lighting.
+
 
 

@@ -51,6 +51,7 @@ Upon receiving information of music note and rhythm, the system will determine n
 
 There are numerous factors affecting the moving speed of the mechanical hand. First they excluded the weight factor and calculated the result of initial stage of hand speed. So far the hand promoter movements can follow several factors such as the interval containing seven keys (C,D,E,F,G,A,B) obtained from research on fundamental acoustic range, the time required for the hand to move from one interval to the next, the study on basic dimension of piano, the length of piano keys, and the hand moving speed from the left-most side to the right-most side. The study shows there are two stages of the sequence of hand movement as shown in Figure 2: the speed of movement from C5 to F5, and the speed of movement from F5 to C6 of the next interval
 
+![](https://www.researchgate.net/publication/270723392/figure/fig1/AS:393146056888323@1470744732140/Finger-movement-position.png)
 
                                                   **HAND MOVEMENT MECHANISM.**
 

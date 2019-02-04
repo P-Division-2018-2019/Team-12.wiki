@@ -8,7 +8,7 @@
 
  **4.** Users: **KLE TECH STUDENTS**
 
-| **Questions such as** | **Answers** | **CATEGORIES** |
+| **Questions such as** |**Answers** | **Categories** |
 | --- | --- | --- |
 | 1.What type of instrument it should play? | Piano |   |
 | 2.How many types of tune do you want it to play? | 4 types of tunes. |             OBJECTIVES     |
@@ -25,7 +25,7 @@
 
  Following was the information obtained from basic research and customer interaction
 
-| **       Observation and from Lit.Survey** | **                         Requirements** |
+|        **Observation and from Lit.Survey** | **Requirements** |
 | --- | --- |
 | 1.Generally a bot plays 3 to 4 tunes as an    alternative option. | The bot will play **4** tunes. |
 | 2.According to survey tunes played by the bots range between 1-2 minutes. | Our bot will play a tune for **30** seconds. |
@@ -36,7 +36,7 @@
 
 |   **Sl. No.**   |   **Components or Parts used** |   **Mechanism/working Principle Identified** |   **Links** |
 | --- | --- | --- | --- |
-|   **Electronics** |   **Mechanical** |
+|   |**Electronics**--------------**Mechanical** |
 | 1 | **Mechanical** : Linear motor, stepper motor, pneumatic cylinder, nuts, bolts **Electronic** :Arduino,adapter   | Linear motor will help the hands to slide it horizontally with step motor making it to move step wise to click the piano notes . | https://youtu.be/IwuiOwZrzCM |
 | 2 | **Mechanical:** Chop sticks, nuts, bolts, aluminium holder, fishing pole **Electronic:** Arduino Uno ,adapter, wires ,two servos. | The code will help one servo to make the aluminium holded servo move left and right as per the instructions given to it. | https://www.youtube.com/watch?v=vFC7ya5Q5n4 |
 

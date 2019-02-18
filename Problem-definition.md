@@ -10,18 +10,18 @@
 
 **Problem definition** :
 
-Design a bot that can play a piano.It should play for tunes.It should be compact. It should also be cost efficient.
+Design a bot that can play a piano.It should play four tunes.It should be compact. It should also be cost efficient.
 
 
 **Constraints** :
 
-1.Dimensions-( 0.6x0.6x0.5 ) metre.
+1.Dimensions-( 0.6x0.6x0.5 ) meter.
 
 2.Must be safe for children in every aspect.
 
-3. Time duration for tune should be ranging from 20 to 30 seconds
+3.Time duration for tune should be ranging from 20 to 30 seconds
 
-4.Cost estimation 2500-3000 rupees.
+4.Cost estimation 2500-3000 rupees. 
 
 **Problem definition** :
 

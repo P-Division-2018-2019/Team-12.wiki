@@ -27,7 +27,7 @@ Design a bot that can play a piano.It should play four tunes.It should be compac
 
 **Problem definition** :
 
-Design a bot that can play a piano and offer a choice of four tunes to the user. The tune is to be played for 30 seconds . It must be safe for children and compact. it should be cost efficient having an estimated cost is 2500-3000 rupees.
+Design a bot that can play a piano and offer a choice of four tunes to the user. The tune is to be played for 30 seconds . It must be safe for children and compact. It should be cost efficient having an estimated cost is 2500-3000 rupees.
 
 
 

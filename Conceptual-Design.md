@@ -32,8 +32,9 @@
 
 **CONCEPT**  **3:**
 
-![](https://user-images.githubusercontent.com/46952818/52966021-3cecaf00-33cc-11e9-86f7-7856ace6bb06.jpg)
+
 
 
 **CONCEPT**  **4:**
 
+![](https://user-images.githubusercontent.com/46952818/52966195-b2587f80-33cc-11e9-9ba7-5cc8975ffdd1.jpg)

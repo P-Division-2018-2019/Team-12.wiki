@@ -28,6 +28,8 @@
 
 **CONCEPT**  **2:**
 
+![](https://user-images.githubusercontent.com/46956396/52964365-217fa500-33c8-11e9-9c9c-946ac285220e.jpg)
+
 **CONCEPT**  **3:**
 
 

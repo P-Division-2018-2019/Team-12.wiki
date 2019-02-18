@@ -8,6 +8,7 @@
 
 4) It has to be cost efficient.
 
+
 **Problem definition** :
 
 Design a bot that can play a piano.It should play four tunes.It should be compact. It should also be cost efficient.
@@ -15,7 +16,7 @@ Design a bot that can play a piano.It should play four tunes.It should be compac
 
 **Constraints** :
 
-1.Dimensions-( 0.6x0.6x0.5 ) meter.
+1.Dimensions of bot and piano-( 0.6 x 0.6 x 0.5 ) meter,(604 x 211 x 57)mm.
 
 2.Must be safe for children in every aspect.
 
@@ -23,10 +24,10 @@ Design a bot that can play a piano.It should play four tunes.It should be compac
 
 4.Cost estimation 2500-3000 rupees. 
 
+
 **Problem definition** :
 
-
-Design a bot that can play a piano and offer a choice of four tunes to the user. The tune is  to be played for 30 seconds . it must be safe for children. The estimated cost is 2500-3000 rupees.
+Design a bot that can play a piano and offer a choice of four tunes to the user. The tune is to be played for 30 seconds . It must be safe for children and compact. it should be cost efficient having an estimated cost is 2500-3000 rupees.
 
 
 
@@ -39,16 +40,10 @@ Design a bot that can play a piano and offer a choice of four tunes to the user.
 
 3) The user should be able to select the tune to  be played.
 
-4) The tune played is to be displayed.
-
-5) It will be provided with additional function of lighting.
-
+4) The number of the tune played is to be displayed.
 
 
 **Problem definition** :
 
-
-Design a bot that can play a piano and offer a choice of four tunes to the user. The tune is  to be played for 30 seconds .The tune must be repeated when instructed .The name of the tune must be displayed. It must be safe for children. The estimated cost is 2500-3000 rupees. We must be able to use it both manually and automactically. It should have an additional function of lighting.
-
-
+Design a bot that can play a piano and offer a choice of four tunes to the user.It should be compact and should also be cost efficient. It must be safe for children with an estimated cost is 2500-3000 rupees. The tune is to be played for 30 seconds along with the tune to be repeated when instructed .It must be able to use it both manually and automatically.The number of the tune must be displayed.  
 

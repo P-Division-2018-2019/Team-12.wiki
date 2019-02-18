@@ -1,3 +1,17 @@
+
+2.3.2 **Glass box representation of the system in terms of functional blocks (requirements in the system with respect to user actions)**
+
+
+
+
+
+
+ ![](https://user-images.githubusercontent.com/46956396/52960115-0e67d780-33be-11e9-99d6-91dfd305818e.png)
+
+***
+
+
+
 **Task 2.4:**   **Morphological chart by exploring the other alternative means of achieving the .functions.**
 
 | **Function** | **Mean1** | **Mean2** | **Mean3** | **Mean4** |

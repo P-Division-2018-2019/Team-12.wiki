@@ -1,7 +1,45 @@
 
+| Inputs | Outputs |
+| --- | --- |
+| Electricity (AC adapter) | Electricity (sound energy) |
+| Enter the input for selection of  tune | Displaying the name of the input tune. |
+|   | Start to play the tune (input by the user) |
+| Repeat button( for repetition of tune) | Repeat the tune when the user presses the repeat button . |
+| Stop button | Stop the tune which is being played 
+
+
+
+
+
+
+
 2.3.2 **Glass box representation of the system in terms of functional blocks (requirements in the system with respect to user actions)**
 
+**Black box representation:**
 
+
+
+1.Electricity (AC adapter)                                                                    Electricity (sound energy).
+
+2. Input(selection).                                                               Display(input)Plays tune.
+
+3.Input (repeat).                                                                  Repeats the tune.
+
+4.Input(stop).                                                                     Stops 
+
+
+
+Task 2.3 **: List the functions of the system.**
+
+| 1.Displaying alternatives of tunes available |
+| --- |
+| 2.Accepting and validating the tune selected by the user. |
+| 3.System allowance for the external connectivity. |
+| 4.Repeating the tune on the command given by the user. |
+| 5.Controlling the volume as per requirement. |
+| 6.Interruptions in between playing of tunes. |
+| 7. Bot motion for execution of instruction by the user.   |
+| 8. Notification for invalid input by the user. |
 
 
 
@@ -9,6 +47,9 @@
  ![](https://user-images.githubusercontent.com/46956396/52960115-0e67d780-33be-11e9-99d6-91dfd305818e.png)
 
 ***
+
+
+
 
 
 

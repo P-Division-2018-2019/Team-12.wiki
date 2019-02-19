@@ -13,7 +13,7 @@
 
 
 
-2.3.2 **Glass box representation of the system in terms of functional blocks (requirements in the system with respect to user actions)**
+
 
 **Black box representation:**
 
@@ -42,7 +42,7 @@ Task 2.3 **: List the functions of the system.**
 | 8. Notification for invalid input by the user. |
 
 
-
+2.3.2 **Glass box representation of the system in terms of functional blocks (requirements in the system with respect to user actions)**
 
  ![](https://user-images.githubusercontent.com/46956396/52960115-0e67d780-33be-11e9-99d6-91dfd305818e.png)
 

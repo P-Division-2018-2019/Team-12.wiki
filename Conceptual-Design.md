@@ -24,14 +24,7 @@ Design a bot that can play a piano and offer a choice of four tunes to the user 
 **Black box representation:**
 
 
-
-1.Electricity (AC adapter)                                                                    Electricity (sound energy).
-
-2. Input(selection).                                                               Display(input)Plays tune.
-
-3.Input (repeat).                                                                  Repeats the tune.
-
-4.Input(stop).                                                                     Stops 
+![](https://user-images.githubusercontent.com/46956396/52995252-110b1100-3440-11e9-8d31-df54f40185fb.png)
 
 
 

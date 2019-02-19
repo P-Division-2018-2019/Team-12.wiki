@@ -1,11 +1,11 @@
 
-**Problem definition** :
+## **Problem definition** :
 
 Design a bot that can play a piano and offer a choice of four tunes to the user with dimensions of bot and piano as ( 0.6 x 0.6 x 0.5 ) meter and (604 x 211 x 57)mm respectively.It should be compact and should also be cost efficient. It must be safe for children with an estimated cost is 2500-3000 rupees. The tune is to be played for 30 seconds along with the tune to be repeated when instructed .It must be able to use it both manually and automatically.The number of the tune must be displayed. 
 
 
 
-| Inputs | Outputs |
+|  Inputs |  Outputs |
 | --- | --- |
 | Electricity (AC adapter) | Electricity (sound energy) |
 | Enter the input for selection of  tune | Displaying the number of the input tune. |
@@ -28,7 +28,7 @@ Design a bot that can play a piano and offer a choice of four tunes to the user 
 
 
 
-Task 2.3 **: List the functions of the system.**
+## Task 2.3 **: List the functions of the system.**
 
 |1.Displaying alternatives of tunes available |
 | --------------------------------------------|
@@ -40,12 +40,12 @@ Task 2.3 **: List the functions of the system.**
 | 7. Notification for invalid input by the user. |
 
 
-# **Functional Tree**
+##  **Functional Tree**
 
 ![](https://user-images.githubusercontent.com/46956396/52995672-511ec380-3441-11e9-82bd-19d234da183e.png)
 
 
-2.3.2 **Glass box representation of the system in terms of functional blocks (requirements in the system with respect to user actions)**
+## 2.3.2 **Glass box representation of the system in terms of functional blocks (requirements in the system with respect to user actions)**
 
  ![](https://user-images.githubusercontent.com/46956396/52960115-0e67d780-33be-11e9-99d6-91dfd305818e.png)
 
@@ -56,7 +56,7 @@ Task 2.3 **: List the functions of the system.**
 
 
 
-**Task 2.4:**   **Morphological chart by exploring the other alternative means of achieving the .functions.**
+## **Task 2.4:**   **Morphological chart by exploring the other alternative means of achieving the .functions.**
 
 | **Function** | **Mean1** | **Mean2** | **Mean3** | **Mean4** |
 | --- | --- | --- | --- | --- |
@@ -65,16 +65,16 @@ Task 2.3 **: List the functions of the system.**
 | **3. Movement controller.** | Driving belt | Simple set of rods | Motor controlled drive | Channel |
 | **4. Key presser.** | Robotic arm | Sticks | PC controller | Worm and worm wheel |
 
-**CONCEPT**  **1 :**
+### **CONCEPT**  **1 :**
 
 ![](https://user-images.githubusercontent.com/46956396/52963908-0c564680-33c7-11e9-8e28-380c3542120a.jpg)
 
 
-**CONCEPT**  **2:**
+### **CONCEPT**  **2:**
 
 ![](https://user-images.githubusercontent.com/46956396/52964365-217fa500-33c8-11e9-9c9c-946ac285220e.jpg)
 
-**CONCEPT**  **3:**
+### **CONCEPT**  **3:**
 
 ![](https://user-images.githubusercontent.com/46952818/52966362-167b4380-33cd-11e9-848f-7937171860ce.jpg)
 

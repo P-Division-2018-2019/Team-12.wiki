@@ -30,15 +30,14 @@ Design a bot that can play a piano and offer a choice of four tunes to the user 
 
 Task 2.3 **: List the functions of the system.**
 
-| 1.Displaying alternatives of tunes available |
-| --- |
-| 2.Accepting and validating the tune selected by the user. |
+|1.Displaying alternatives of tunes available |
+| --------------------------------------------|
+| 2.Accepting,validating and repeating the tune on the command given by the user. |
 | 3.System allowance for the external connectivity. |
-| 4.Repeating the tune on the command given by the user. |
-| 5.Controlling the volume as per requirement. |
-| 6.Interruptions in between playing of tunes. |
-| 7. Bot motion for execution of instruction by the user.   |
-| 8. Notification for invalid input by the user. |
+| 4.Controlling the volume as per requirement. |
+| 5.Interruptions in between playing of tunes. |
+| 6. Bot motion for execution of instruction by the user.   |
+| 7. Notification for invalid input by the user. |
 
 
 # **Functional Tree**

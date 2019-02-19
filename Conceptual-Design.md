@@ -41,6 +41,11 @@ Task 2.3 **: List the functions of the system.**
 | 8. Notification for invalid input by the user. |
 
 
+# **Functional Tree**
+
+![](https://user-images.githubusercontent.com/46956396/52995672-511ec380-3441-11e9-82bd-19d234da183e.png)
+
+
 2.3.2 **Glass box representation of the system in terms of functional blocks (requirements in the system with respect to user actions)**
 
  ![](https://user-images.githubusercontent.com/46956396/52960115-0e67d780-33be-11e9-99d6-91dfd305818e.png)

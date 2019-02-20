@@ -49,7 +49,6 @@ The best concept selected is **Design idea 1.**
 |                 | 3.safety             | 5           | No risk of breaking down                                                                                                 |
 |                 | 4.Affordable.        | 6           | Simple sticks and a motor wont be expensive.                                                                             |
 |                 | 5.Compact.           | \-2         | Wont be compact due to use of sticks                                                                                     |
-
 | Design Idea No. | Objective            | Score Given | Justification                                                                                                            |
 | 2.              | Alternative tunes.   | 0           | Same number of tunes                                                                                                     |
 |                 | Easy to use.         | 6           | 3D printing of hand (joints connected by nuts and screws)                                                                |

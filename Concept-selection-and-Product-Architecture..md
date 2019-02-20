@@ -85,6 +85,8 @@ The best concept selected is **Design idea 1.**
 
 **COMPONENT HIERARCHY :**
 
+![](https://user-images.githubusercontent.com/46952818/53110087-4018a400-3560-11e9-9884-7557c7db60e9.png)
+
 **INTERACTIONS:**
 
 | **SUBSYSTEM 1**                                                                                                                                                                                                                                                                                                                                                                                                            |                  |                  |                  |

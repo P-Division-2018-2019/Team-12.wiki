@@ -46,17 +46,17 @@ Assigned weightages for the stated objectives:
 
 | Design Idea No. | Objective            | Score Given | Justification                                                                                                            |
 |-----------------|----------------------|-------------|--------------------------------------------------------------------------------------------------------------------------|
-| 1.              | 1.Alternative tunes. | 0           | Same number of tunes                                                                                                     |
-|                 | 2. Easy to use       | 12          | Use of simple sticks connected with a motor                                                                              |
-|                 | 3.Safety             | 5           | No risk of breaking down                                                                                                 |
-|                 | 4.Affordable.        | 6           | Simple sticks and a motor wont be expensive.                                                                             |
-|                 | 5.Compact.           | \-2         | Wont be compact due to use of sticks                                                                                     |
+| 1.              | 1.Alternative tunes. | 0           | Same number of tunes.                                                                                                     |
+|                 | 2. Easy to use       | 12          | Use of simple sticks connected with a motor.                                                                              |
+|                 | 3.Safety             | 5           | No risk of breaking down.                                                                                                 |
+|                 | 4.Affordable.        | 6           | Simple sticks and a motor won't be expensive.                                                                             |
+|                 | 5.Compact.           | \-2         | Won't be compact due to use of sliding rods.                                                                                    |
 | **Design Idea No**. | **Objective**            | **Score Given** | **Justification**                                                                                                            |
-| 2.              | Alternative tunes.   | 0           | Same number of tunes                                                                                                     |
-|                 | Easy to use.         | 6           | Due to more number of pressers , tuning of the bot becomes more precise                                                               |
-|                 | Safety               | 0           | Use of such complex mechanism makes system vulnerable                                                                                                                           |
-|                 | Affordable.          | \-3         | Due to 3D printing and specific size of nuts and screws the price may shoot up.                                          |
-|                 | Compact.             | 2           | It is gonna be a small one as the only moving part is the hand                                                           |
+| 2.              | Alternative tunes.   | 0           | Same number of tunes.                                                                                                     |
+|                 | Easy to use.         | 6           | Due to more number of pressers , tuning of the bot becomes more precise.                                                               |
+|                 | Safety               | 0           | Use of such complex mechanism makes system vulnerable.                                                                                                                           |
+|                 | Affordable.          | \-3         | Due to 3D printing and specific size of nuts and screws the price. may shoot up.                                          |
+|                 | Compact.             | 2           | It will be compact one as the only moving part is the hand.                                                           |
 | **Design Idea No**. | **Objective**            | **Score Given** | **Justification**                                                                                                            |
 | 3.              | 1.Alternative tunes. | 0           |  \-                                                                                                                        |
 |                 | 2.Easy to use.       | 0           | \-                                                                                                                       |

@@ -63,9 +63,9 @@ The best concept selected is **Design idea 1.**
 |                 | 5.Compact.           | 0           | \-                                                                                                                       |
 | **Design Idea No**. | **Objective**            | **Score Given** | **Justification**                                                                                                            |
 | 4.              | 1.Alternative tunes. | 0           | Same number of tunes                                                                                                     |
-|                 | 2.easy to use.       | 6           | The worm wheel will rotate and then stop to the destined position near the piano and then the stick will push the button |
+|                 | 2.easy to use.       | 6           | The conveyor will move and then stop to the destined position near the piano and then the worm will stick will push the button |
 |                 | 3.safety.            | \-5         | Due to dust on worm wheel , friction increases and hindrance is caused to the motion of worm wheel                       |
-|                 | 4.Affordable.        | \-6         | Will require a lot of worm wheels of different sizes and with different number of teeth , and this can get costly.       |
+|                 | 4.Affordable.        | \-6         | Will require a lot of worm wheels for its functioning , and this can get costly.       |
 |                 | 5.Compact.           | 2           | It be the size of the piano                                                                                              |
 
 ##  CLUSTERING OF SUB-FUNCTIONS AND FUNCTIONS INTO SUBSYSTEMS IN FUNCTIONAL TREE :

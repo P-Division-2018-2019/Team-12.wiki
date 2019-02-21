@@ -81,9 +81,9 @@ Assigned weightages for the stated objectives:
 | **SL.NO.** | **SUBSYSTEM NAME.** |
 | --- | --- |
 | **1** | **External connectivity.** |
-| **2** | **Taking and displaying input.** |
-| **3** | **Validating and notifications.** |
-| **4** | **Bot motion and execution.** |
+| **2** | **Tune selection** |
+| **3** | **Bot motion.** |
+| **4** | **Error notification.** |
 
 
 

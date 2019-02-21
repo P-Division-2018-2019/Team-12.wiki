@@ -82,8 +82,8 @@ Assigned weightages for the stated objectives:
 | --- | --- |
 | **1** | **External connectivity.** |
 | **2** | **Tune selection** |
-| **3** | **Bot motion.** |
-| **4** | **Error notification.** |
+| **3** | **Error notification.** |
+| **4** | **Bot motion.** |
 
 
 

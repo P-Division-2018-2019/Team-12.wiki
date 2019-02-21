@@ -38,7 +38,9 @@ Assigned weightages for the stated objectives:
 | \-Score             |                | \-2               | \-3               | 0                 | \-11              |
 | TOTAL               |                | 21                | 5                 | 0                 | \-3               |
 
-The best concept selected is **Design idea 1.**
+
+
+## The best concept selected is **Design idea 1.**
 
 ## Justification:
 

@@ -55,7 +55,7 @@ Assigned weightages for the stated objectives:
 | 2.              | Alternative tunes.   | 0           | Same number of tunes.                                                                                                     |
 |                 | Easy to use.         | 6           | Due to more number of pressers , tuning of the bot becomes more precise.                                                               |
 |                 | Safety               | 0           | Use of such complex mechanism makes system vulnerable.                                                                                                                           |
-|                 | Affordable.          | \-3         | Due to 3D printing and specific size of nuts and screws the price. may shoot up.                                          |
+|                 | Affordable.          | \-3         | Due to the complex structure of hand mechanism,functioning requires more number of motors.                                          |
 |                 | Compact.             | 2           | It will be compact one as the only moving part is the hand.                                                           |
 | **Design Idea No**. | **Objective**            | **Score Given** | **Justification**                                                                                                            |
 | 3.              | 1.Alternative tunes. | 0           |  \-                                                                                                                        |

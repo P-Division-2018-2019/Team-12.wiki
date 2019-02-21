@@ -49,19 +49,19 @@ The best concept selected is **Design idea 1.**
 |                 | 3.safety             | 5           | No risk of breaking down                                                                                                 |
 |                 | 4.Affordable.        | 6           | Simple sticks and a motor wont be expensive.                                                                             |
 |                 | 5.Compact.           | \-2         | Wont be compact due to use of sticks                                                                                     |
-| Design Idea No. | Objective            | Score Given | Justification                                                                                                            |
+| **Design Idea No**. | **Objective**            | **Score Given** | **Justification**                                                                                                            |
 | 2.              | Alternative tunes.   | 0           | Same number of tunes                                                                                                     |
 |                 | Easy to use.         | 6           | 3D printing of hand (joints connected by nuts and screws)                                                                |
 |                 | Safety               | 0           |                                                                                                                          |
 |                 | Affordable.          | \-3         | Due to 3D printing and specific size of nuts and screws the price may shoot up.                                          |
 |                 | Compact.             | 2           | It is gonna be a small one as the only moving part is the hand                                                           |
-| Design Idea No. | Objective            | Score Given | Justification                                                                                                            |
+| **Design Idea No**. | **Objective**            | **Score Given** | **Justification**                                                                                                            |
 | 3.              | 1.Alternative tunes. | 0           |                                                                                                                          |
 |                 | 2.easy to use.       | 0           | \-                                                                                                                       |
 |                 | 3.Safety.            | 0           | \-                                                                                                                       |
 |                 | 4.Affordable.        | 0           | \-                                                                                                                       |
 |                 | 5.Compact.           | 0           | \-                                                                                                                       |
-| Design Idea No. | Objective            | Score Given | Justification                                                                                                            |
+| **Design Idea No**. | **Objective**            | **Score Given** | **Justification**                                                                                                            |
 | 4.              | 1.Alternative tunes. | 0           | Same number of tunes                                                                                                     |
 |                 | 2.easy to use.       | 6           | The worm wheel will rotate and then stop to the destined position near the piano and then the stick will push the button |
 |                 | 3.safety.            | \-5         | Due to dust on worm wheel , friction increases and hindrance is caused to the motion of worm wheel                       |

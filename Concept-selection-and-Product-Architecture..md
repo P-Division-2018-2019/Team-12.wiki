@@ -1,7 +1,7 @@
 
 
 
-**PHASE – 2 CONCEPTUAL DESIGN (CONTINUED..)**
+#  PHASE – 2 CONCEPTUAL DESIGN (CONTINUED..)
 
 Below are the identified and prioritized objectives:
 
@@ -25,7 +25,7 @@ Assigned weightages for the stated objectives:
 | Affordable.        | 3              |
 | Compact.           | 2              |
 
-***PUGH CHART**:*
+## PUGH CHART:
 
 | **OBJECTIVES**      | **WEIGHTAGES** | **DESIGN IDEA 1** | **DESIGN IDEA 2** | **DESIGN IDEA 3** | **DESIGN IDEA 4** |
 |---------------------|----------------|-------------------|-------------------|-------------------|-------------------|
@@ -40,7 +40,7 @@ Assigned weightages for the stated objectives:
 
 The best concept selected is **Design idea 1.**
 
-**Justification:**
+## Justification:
 
 | Design Idea No. | Objective            | Score Given | Justification                                                                                                            |
 |-----------------|----------------------|-------------|--------------------------------------------------------------------------------------------------------------------------|
@@ -83,11 +83,14 @@ The best concept selected is **Design idea 1.**
 | **3** | **Validating and notifications.** |
 | **4** | **Bot motion and execution.** |
 
-**COMPONENT HIERARCHY :**
+
+
+## COMPONENT HIERARCHY :
 
 ![](https://user-images.githubusercontent.com/46952818/53110087-4018a400-3560-11e9-9884-7557c7db60e9.png)
 
-**INTERACTIONS:**
+
+## INTERACTIONS:
 
 | **SUBSYSTEM 1**                                                                                                                                                                                                                                                                                                                                                                                                            |                  |                  |                  |
 |----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|------------------|------------------|

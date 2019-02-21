@@ -68,9 +68,9 @@ The best concept selected is **Design idea 1.**
 |                 | 4.Affordable.        | \-6         | Will require a lot of worm wheels of different sizes and with different number of teeth , and this can get costly.       |
 |                 | 5.Compact.           | 2           | It be the size of the piano                                                                                              |
 
+##  CLUSTERING OF SUB-FUNCTIONS AND FUNCTIONS INTO SUBSYSTEMS IN FUNCTIONAL TREE :
 
-
-
+![](https://user-images.githubusercontent.com/46956396/53154145-1901b700-35e0-11e9-95ee-c2f69a9cc9c8.png)
 
 
 

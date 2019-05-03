@@ -26,7 +26,6 @@
 |        **Observation and from Lit.Survey** | **Requirements** |
 | --- | --- |
 | 1.Generally a bot plays 3 to 4 tunes as an    alternative option. | The bot will play **4** tunes. |
-
 | 2.Normally the audible range is 60 dB SPL onwards and after 140 dB SPL the noise turns irritating.   | Our bot will have a range of **70** to **80** db SPL. |
 | 3. Bots will all the above functions range from 5000 to 10,000 rupees. | The estimated cost is **3000** rupees. |
 | 4.These bots are fragile and need to be kept out of a child&#39;s reach. | Our bot will be child friendly as we have taken certain precautions to achieve this. |

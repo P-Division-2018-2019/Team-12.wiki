@@ -45,5 +45,5 @@ Design a bot that can play a piano and offer a choice of four tunes to the user 
 
 **Problem definition** :
 
-Design a bot that can play a piano and offer a choice of four tunes to the user with dimensions of bot and piano as ( 0.6 x 0.6 x 0.5 ) meter and (604 x 211 x 57)mm respectively.It should be compact and should also be cost efficient. It must be safe for children with an estimated cost is 2500-3000 rupees. The tune is to be played for 30 seconds along with the tune to be repeated when instructed .It must be able to use it both manually and automatically.The number of the tune must be displayed.  
+Design a bot that can play a piano and offer a choice of four tunes to the user with dimensions of bot and piano as ( 0.6 x 0.6 x 0.5 ) meter and (604 x 211 x 57)mm respectively.It should be compact and should also be cost efficient approx.3000 rupees to serve the sole purpose. It should be able to take in various inputs and in the end it should blink on the completion of tune.  
 

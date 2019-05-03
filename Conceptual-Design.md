@@ -72,7 +72,7 @@ Design a bot that can play a piano and offer a choice of four tunes to the user 
 
 ### **CONCEPT**  **2:**
 
-![](https://user-images.githubusercontent.com/46956396/52964365-217fa500-33c8-11e9-9c9c-946ac285220e.jpg)
+![](https://user-images.githubusercontent.com/46952818/57156920-e6a0e100-6dfc-11e9-9d5f-bd2f303263e3.jpeg)
 
 ### **CONCEPT**  **3:**
 

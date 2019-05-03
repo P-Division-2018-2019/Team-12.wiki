@@ -1,7 +1,7 @@
 
 ## **Problem definition** :
 
-Design a bot that can play a piano and offer a choice of four tunes to the user with dimensions of bot and piano as ( 0.6 x 0.6 x 0.5 ) meter and (604 x 211 x 57)mm respectively.It should be compact and should also be cost efficient. It must be safe for children with an estimated cost is 2500-3000 rupees. The tune is to be played for 30 seconds along with the tune to be repeated when instructed .It must be able to use it both manually and automatically.The number of the tune must be displayed. 
+Design a bot that can play a piano and offer a choice of four tunes to the user with dimensions of bot and piano as ( 70 x 60 x 20 ) cm and (604 x 211 x 57)mm respectively.It should be compact and should also be cost efficient. It must be safe for children with an estimated cost is 2500-3000 rupees. The tune is to be played for 30 seconds along with the tune to be repeated when instructed .It must be able to use it both manually and automatically.The number of the tune must be displayed. 
 
 
 
@@ -34,10 +34,9 @@ Design a bot that can play a piano and offer a choice of four tunes to the user 
 | --------------------------------------------|
 | 2.Accepting,validating and repeating the tune on the command given by the user. |
 | 3.System allowance for the external connectivity. |
-| 4.Controlling the volume as per requirement. |
-| 5.Interruptions in between playing of tunes. |
-| 6. Bot motion for execution of instruction by the user.   |
-| 7. Notification for invalid input by the user. |
+| 4.Interruptions in between playing of tunes. |
+| 5. Bot motion for execution of instruction by the user.   |
+| 6. Notification for completion. |
 
 
 ##  **Functional Tree**
@@ -61,7 +60,7 @@ Design a bot that can play a piano and offer a choice of four tunes to the user 
 | **Function** | **Mean1** | **Mean2** | **Mean3** | **Mean4** |
 | --- | --- | --- | --- | --- |
 | **1.Tune selection.** | Voice control | Keypad | Bluetooth | Touchscreen |
-| **2. Error  notification.** | Buzzer | Display | Vibration | LED |
+| **2. completion  notification.** | Buzzer | Display | Vibration | LED |
 | **3. Movement controller.** | Driving belt | Simple set of rods | Motor controlled drive | Channel |
 | **4. Key presser.** | Robotic arm | Sticks | PC controller | Worm and worm wheel |
 

@@ -7,3 +7,5 @@ All the subsystems are combined to form a single working musical bot.This integr
 ![](https://user-images.githubusercontent.com/46952818/57158113-2a491a00-6e00-11e9-9d1f-2ab8f2b7476a.png)
 
 CIRCUIT DIAGRAM-
+
+![](https://user-images.githubusercontent.com/46952818/57247577-d9366180-705d-11e9-987e-178f80e0acee.png)

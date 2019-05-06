@@ -1,14 +1,20 @@
 Musical bot construction can be divided in following three subsystems which includes bot motion,external connectivity and tune complition notification.
 
-## SUBSYSTEM 1 : BOT MOTION
+## SUBSYSTEM 1 : BOT MOTION(BASE)
+
+### 3D model: 
+
+![](https://user-images.githubusercontent.com/46956396/57250032-21588280-7064-11e9-9bf7-9e9233699b23.png)
  
  BILL OF MATERIAL-
+
 ![](https://user-images.githubusercontent.com/46952818/57244372-dafc2700-7055-11e9-9a10-508d9b998dbe.png)
 ![](https://user-images.githubusercontent.com/46952818/57244529-362e1980-7056-11e9-9103-64c3839d4de2.png)
 
 CIRCUIT DIAGRAM-
 
 ![](https://user-images.githubusercontent.com/46952818/57245120-b43ef000-7057-11e9-8820-747b4a3d673f.png)
+
 
 
 ## SUBSYSTEM 2 : TUNE COMPLETION NOTIFICATION

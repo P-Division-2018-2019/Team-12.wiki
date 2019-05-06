@@ -1,2 +1,10 @@
+All the subsystems are combined to form a single working musical bot.This integration of all the subsystems can be shown as by following:
+## INTEGRATED SYSTEM
+ 
+ BILL OF MATERIAL-
+
 ![](https://user-images.githubusercontent.com/46952818/57157606-d4c03d80-6dfe-11e9-8248-8929b6e8cae5.png)
+
+CIRCUIT DIAGRAM-
+
 ![](https://user-images.githubusercontent.com/46952818/57158113-2a491a00-6e00-11e9-9d1f-2ab8f2b7476a.png)

@@ -1,4 +1,4 @@
-Here the bluetooth module is used and execution is performed.
+Here the bluetooth module is used and execution is performed and LED is used to denote compilation of the tunes.This sprint completes the working musical bot.
 
  ## PROGRAM :
 
@@ -261,3 +261,6 @@ blue=NULL;
 }
 
 }
+## SPRINT 2:EXTERNAL CONNECTIVITY IMAGE
+
+![](https://user-images.githubusercontent.com/46952818/57320130-d00bca00-711b-11e9-84b2-b11893e606d9.jpeg)

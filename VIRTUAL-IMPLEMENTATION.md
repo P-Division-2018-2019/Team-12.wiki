@@ -4,7 +4,10 @@ Musical bot construction can be divided in following three subsystems which incl
 
 ### 3D model: 
 
+
 ![](https://user-images.githubusercontent.com/46956396/57250032-21588280-7064-11e9-9bf7-9e9233699b23.png)
+
+
  
  BILL OF MATERIAL-
 

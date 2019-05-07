@@ -46,6 +46,8 @@ delay(300); //give time to pick finger up before next slider move
 
 }
 
+## SPRINT 1 IMAGE:
 
+![](https://user-images.githubusercontent.com/46952818/57319059-596dcd00-7119-11e9-9ecf-00982bf1aaca.jpeg)
 
                                                                                                                                                                                                                                                                                                                                                        

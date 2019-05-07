@@ -268,3 +268,12 @@ blue=NULL;
 IMAGE 2- BLUETOOTH APP
 
 ![](https://user-images.githubusercontent.com/46952818/57322996-81156300-7122-11e9-853a-75064bbb13f0.jpeg)
+
+
+Functionality
+
+In this phase a Bluetooth module is designed to give input to the bot , to play one of the 4 tunes .And at the end of each tune the slider is bought to the initial position.
+
+Testing
+
+In this testing phase , inputs are given continuously to check the output

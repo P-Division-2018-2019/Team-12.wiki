@@ -1,5 +1,8 @@
 Here the bluetooth module is used and execution is performed and LED is used to denote compilation of the tunes.This sprint completes the working musical bot.
 
+## FLOWCHART : 
+![](https://user-images.githubusercontent.com/46956396/57326139-6397c780-7129-11e9-90c1-d1efba4ae9ae.png)
+
  ## PROGRAM :
 
 #include <Servo.h>

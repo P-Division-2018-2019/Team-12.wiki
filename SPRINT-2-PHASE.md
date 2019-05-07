@@ -264,3 +264,7 @@ blue=NULL;
 ## SPRINT 2:EXTERNAL CONNECTIVITY IMAGE
 
 ![](https://user-images.githubusercontent.com/46952818/57320130-d00bca00-711b-11e9-84b2-b11893e606d9.jpeg)
+
+IMAGE 2- BLUETOOTH APP
+
+![](https://user-images.githubusercontent.com/46952818/57322996-81156300-7122-11e9-853a-75064bbb13f0.jpeg)

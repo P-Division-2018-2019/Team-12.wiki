@@ -10,9 +10,9 @@ Design a bot that can play a piano and offer a choice of four tunes to the user 
 | --- | --- |
 | Electricity (AC adapter) | Electricity (sound energy) |
 | Enter the input for selection of  tune | Displaying the number of the input tune. |
-|   | Start to play the tune (input by the user) |
-| Repeat button( for repetition of tune) | Repeat the tune when the user presses the repeat button . |
-| Stop button | Stop the tune which is being played 
+| Process the input  | Start to play the tune (input by the user) |
+| Repeat button(give same input for repetition of tune) | Repeat the tune when the user presses the repeat button . |
+ 
 
 
 

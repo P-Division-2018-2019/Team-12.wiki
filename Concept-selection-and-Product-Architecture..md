@@ -72,7 +72,7 @@ Assigned weightages for the stated objectives:
 
 ##  CLUSTERING OF SUB-FUNCTIONS AND FUNCTIONS INTO SUBSYSTEMS IN FUNCTIONAL TREE :
 
-![](https://user-images.githubusercontent.com/46956396/53154145-1901b700-35e0-11e9-95ee-c2f69a9cc9c8.png)
+![](https://user-images.githubusercontent.com/46952818/57288221-af6d5100-70d6-11e9-9a38-44df6037c14e.png)
 
 
 

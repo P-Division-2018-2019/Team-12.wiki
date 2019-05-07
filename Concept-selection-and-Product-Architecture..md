@@ -89,8 +89,7 @@ Assigned weightages for the stated objectives:
 
 ## COMPONENT HIERARCHY :
 
-![](https://user-images.githubusercontent.com/46956396/53160063-24a7aa80-35ed-11e9-802f-7358779ac3c8.png)
-
+![](https://user-images.githubusercontent.com/46956396/57289470-112eba80-70d9-11e9-86aa-d8ff81e3d053.png)
 
 ## INTERACTIONS:
 

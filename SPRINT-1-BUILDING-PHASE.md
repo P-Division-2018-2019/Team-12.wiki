@@ -48,6 +48,10 @@ delay(300); //give time to pick finger up before next slider move
 
 ## SPRINT 1 IMAGE:
 
+PRESSER-
+
 ![](https://user-images.githubusercontent.com/46952818/57319059-596dcd00-7119-11e9-9ecf-00982bf1aaca.jpeg)
 
-                                                                                                                                                                                                                                                                                                                                                       
+SLIDER-
+ 
+![](https://user-images.githubusercontent.com/46952818/57319681-c897f100-711a-11e9-9cff-47fb9d2aa275.jpeg)                                                                                                                                                                                                                                                                                                                                                      

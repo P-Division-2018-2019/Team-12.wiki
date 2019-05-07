@@ -3,7 +3,7 @@ Musical bot construction can be divided in following three subsystems which incl
 ## SUBSYSTEM 1 : BOT MOTION(BASE)
 
 ### 3D model: 
-
+![](https://user-images.githubusercontent.com/46956396/57289995-235d2880-70da-11e9-8bc9-d67d702bea74.png)
 
 ![](https://user-images.githubusercontent.com/46956396/57250032-21588280-7064-11e9-9bf7-9e9233699b23.png)
 

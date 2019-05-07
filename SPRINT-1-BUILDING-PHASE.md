@@ -47,4 +47,5 @@ delay(300); //give time to pick finger up before next slider move
 }
 
 
+
                                                                                                                                                                                                                                                                                                                                                        

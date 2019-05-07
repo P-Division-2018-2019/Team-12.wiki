@@ -2,6 +2,10 @@ SLIDING FUNCTION plays a major role in the functioning of bot as it helps presse
         
 # SUBSYSTEM NAME : SLIDER AND PRESSER
 
+## FLOWCHART :
+
+![](https://user-images.githubusercontent.com/46956396/57325548-e3bd2d80-7127-11e9-84ec-e510cf9217bb.png)
+
 ## PROGRAM :                    
 
 void setup()

@@ -54,4 +54,13 @@ PRESSER-
 
 SLIDER-
  
-![](https://user-images.githubusercontent.com/46952818/57319681-c897f100-711a-11e9-9cff-47fb9d2aa275.jpeg)                                                                                                                                                                                                                                                                                                                                                      
+![](https://user-images.githubusercontent.com/46952818/57319681-c897f100-711a-11e9-9cff-47fb9d2aa275.jpeg) 
+
+
+Functionality
+
+The bot is designed to move linearly with the help of a servo motor . When the particular input is given , one out of the four tunes is played and before that the pressor is positioned to a predefined position to start playing the tune and the pressor is set to an particular angle of 65 degree . This angle provides the exact amount of force to it , with which it should press for maximum output. And hence forth the same process repeats for different inputs.
+
+Testing
+
+The motors are connected to 5V adaptor and 2A current and tested with various possibilities , such as connecting only one adaptor or drawing 5V from arduino or giving ground connection to arduino without using a bread board .                                                                                                                                                                                                                                                                                                                                                     
